@@ -1,5 +1,5 @@
 {
-  "synced": "2026-11-27T18:15:13Z",
+  "synced": "2026-11-30T13:56:24Z",
   "repos": [
     {
       "name": "playerok-universal",
@@ -27,7 +27,7 @@
     },
     {
       "name": "starvell-universal",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "version": "1.0.0",
       "releases": 1,
