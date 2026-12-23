@@ -1,12 +1,12 @@
 {
-  "synced": "2026-12-22T10:26:51Z",
+  "synced": "2026-12-23T10:22:38Z",
   "repos": [
     {
       "name": "playerok-universal",
-      "stars": 70,
+      "stars": 71,
       "forks": 22,
-      "version": "2.0",
-      "releases": 231,
+      "version": "2.0.2",
+      "releases": 233,
       "created": "2025-06-14T11:46:08Z"
     },
     {
