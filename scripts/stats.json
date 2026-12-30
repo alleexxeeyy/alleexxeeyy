@@ -1,17 +1,17 @@
 {
-  "synced": "2026-12-28T11:49:01Z",
+  "synced": "2026-12-30T10:54:50Z",
   "repos": [
     {
       "name": "playerok-universal",
       "stars": 72,
-      "forks": 23,
+      "forks": 24,
       "version": "2.1.1",
       "releases": 235,
       "created": "2025-06-14T11:46:08Z"
     },
     {
       "name": "PlayerokAPI",
-      "stars": 52,
+      "stars": 53,
       "forks": 5,
       "version": "2.1.1",
       "releases": 3,
